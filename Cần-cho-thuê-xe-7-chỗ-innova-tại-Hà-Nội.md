@@ -6,7 +6,7 @@ Bạn đang **[can thue xe innova 7 cho](http://chothuexe.pro.vn/cho-thue-xe-du-
 Đi ngoại tỉnh: Thời gian : 06h – 18h; giới hạn: 200km/chuyến
 Đi du lịch: Thời gian : theo yêu cầu; giới hạn: theo từng điểm du lịch
 
-*** [THUE XE INNOVA THEO THANG](http://www.ducvinhtravel.com.vn/2013/10/cho-thue-xe-innova-dai-han-gia-re-tai-ha-noi.html)**
+**[THUE XE INNOVA THEO THANG](http://www.ducvinhtravel.com.vn/2013/10/cho-thue-xe-innova-dai-han-gia-re-tai-ha-noi.html)**
 Km sử dụng: 2.600km/tháng
 - Số ngày làm việc: 22 ngày/tháng. (Từ thứ 2 - thứ 6)
 Km sử dụng: 2.200km/tháng
