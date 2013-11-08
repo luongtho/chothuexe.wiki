@@ -1,5 +1,6 @@
 Đức Vinh cho thuê xe 7 chỗ giá rẻ tại Hà Nội. **Hotline:** 043 724 6688 - 0946 021 222 hoặc 0912 206 287
-Bạn đang **[can thue xe innova 7 cho](http://chothuexe.pro.vn/cho-thue-xe-du-lich-7-cho-toyota-innova-g.htm)** tại Hà Nội
+
+Bạn đang **[can thue xe innova 7 cho](http://chothuexe.pro.vn/cho-thue-xe-du-lich-7-cho-toyota-innova-g.htm)** tại Hà Nội Liên hệ ngay với Đức Vinh để nhận giá ưu đãi nhất
 * THUÊ XE INNOVA THEO CHUYẾN 
 Đi Sân bay: Thời gian : 3h/ca xe; km sử dụng: 70km/chuyến
 Đi nội thành (City): Thời gian : 07h – 17h; (Áp dụng trong nội thành Hà Nội cũ) km sử dụng: 100km/ngày
